@@ -1,1 +1,6 @@
 /JavaApplication9/dist/
+build/
+nbproject/private/
+*.log
+Thumbs.db
+desktop.ini
